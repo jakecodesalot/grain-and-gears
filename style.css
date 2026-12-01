@@ -1,0 +1,61 @@
+/* Grain & Gears - style sheet */
+body { margin: 0; font-family: Georgia, serif; background-color: #f4efe6; color: #222; line-height: 1.6; }
+
+/* navigation */
+.navbar { background-color: #222; padding: 15px 40px; display: flex; justify-content: space-between; align-items: center; }
+.navbar h2 { color: white; margin: 0; }
+.navbar a { color: white; text-decoration: none; margin-left: 25px; font-family: Arial, sans-serif; }
+.navbar a:hover { color: #e07a5f; }
+#menu-btn { display: none; }
+
+/* hero */
+.hero { background-color: #4a3b30; color: white; text-align: center; padding: 80px 20px; }
+.hero h1 { font-size: 40px; margin-bottom: 10px; }
+.hero p { width: 60%; margin: 0 auto 25px auto; }
+.button { background-color: #e07a5f; color: white; padding: 12px 25px; text-decoration: none; font-family: Arial, sans-serif; border: none; font-size: 16px; cursor: pointer; }
+.button:hover { background-color: #c8553d; }
+
+/* sections */
+.section { padding: 50px 40px; }
+.section h2 { text-align: center; margin-bottom: 30px; }
+.page-title { background-color: #4a3b30; color: white; text-align: center; padding: 40px 20px; }
+.page-title h1 { margin: 0; }
+
+/* cards */
+.cards { display: flex; gap: 20px; justify-content: center; flex-wrap: wrap; }
+.card { background-color: white; border: 1px solid #ccc; width: 280px; }
+.card .pic { background-color: #ccc; height: 150px; text-align: center; line-height: 150px; font-family: Arial, sans-serif; }
+.card h3, .card p { margin: 12px 15px; }
+.card p { font-size: 14px; color: #555; }
+.card a { color: #c8553d; font-family: Arial, sans-serif; font-size: 14px; margin: 0 15px 15px 15px; display: inline-block; }
+
+/* blog filter */
+.filters { text-align: center; margin-bottom: 30px; }
+.filters button { background: white; border: 1px solid #222; padding: 8px 16px; margin: 4px; cursor: pointer; font-family: Arial, sans-serif; }
+.filters button.active { background: #222; color: white; }
+
+/* about + posts */
+.about { background-color: #e9e1d2; padding: 50px 40px; text-align: center; }
+.about p { width: 60%; margin: 0 auto; }
+.text-page { max-width: 700px; margin: 0 auto; padding: 40px 20px; }
+.text-page .pic { background: #ccc; height: 250px; text-align: center; line-height: 250px; font-family: Arial, sans-serif; margin: 20px 0; }
+
+/* contact form */
+form { max-width: 500px; margin: 0 auto; padding: 40px 20px; }
+form label { display: block; margin-top: 15px; font-family: Arial, sans-serif; }
+form input, form textarea { width: 100%; padding: 10px; margin-top: 5px; box-sizing: border-box; font-size: 16px; }
+#form-msg { margin-top: 15px; font-family: Arial, sans-serif; }
+
+/* footer */
+.footer { background-color: #222; color: #aaa; text-align: center; padding: 25px; font-family: Arial, sans-serif; font-size: 14px; }
+.footer a { color: #aaa; margin: 0 10px; }
+
+/* phones */
+@media (max-width: 600px) {
+  .navbar { flex-wrap: wrap; }
+  #menu-btn { display: block; }
+  #links { display: none; width: 100%; }
+  #links.open { display: block; }
+  #links a { display: block; margin: 10px 0; }
+  .hero p, .about p { width: 90%; }
+}
