@@ -3,5 +3,5 @@ description: Film techniques and camera repair for beginners
 markdown: kramdown
 permalink: /blog/:title/
 
-# Links are relative, so no baseurl setup is needed.
-baseurl: ""
+# Repo name is grain-and-gears. Links are also relative, so they work either way.
+baseurl: "/grain-and-gears"
