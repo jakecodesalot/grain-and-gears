@@ -2,7 +2,7 @@ title: Grain & Gears
 description: Film techniques and camera repair for beginners
 # For a project site (username.github.io/repo-name) set baseurl to "/repo-name".
 # For a user site (username.github.io) leave it as "".
-baseurl: ""
+baseurl: "/grain-and-gears"
 url: ""
 markdown: kramdown
 permalink: /blog/:title/
