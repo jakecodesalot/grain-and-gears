@@ -3,7 +3,5 @@ description: Film techniques and camera repair for beginners
 markdown: kramdown
 permalink: /blog/:title/
 
-# IMPORTANT for links:
-# - repo named username.github.io  -> leave baseurl as ""
-# - any other repo name            -> set baseurl to "/your-repo-name"
+# Links are relative, so no baseurl setup is needed.
 baseurl: ""

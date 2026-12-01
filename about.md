@@ -34,5 +34,5 @@ These are placeholders, so swap them for what you actually use.
 - **Editing software:** [your software here]
 - **Repair kit:** screwdrivers, tweezers, alcohol, and light seal foam
 
-If you try something from a post, let me know how it went on the [contact page]({{ '/contact/' | relative_url }}).
+If you try something from a post, let me know how it went on the [contact page](../contact/).
 </div>

@@ -1,6 +1,7 @@
 ---
 layout: default
 ---
+{% include root.html %}
 <div class="page-title">
   <h1>{{ page.title }}</h1>
   <p class="mb-0">{{ page.date | date: "%B %d, %Y" }} &middot; {{ page.categories | first | capitalize }}</p>
@@ -10,8 +11,8 @@ layout: default
   {{ content }}
   <hr>
   <p>
-    {% if page.previous %}<a href="{{ page.previous.url | relative_url }}">&larr; {{ page.previous.title }}</a><br>{% endif %}
-    {% if page.next %}<a href="{{ page.next.url | relative_url }}">{{ page.next.title }} &rarr;</a><br>{% endif %}
-    <a href="{{ '/blog/' | relative_url }}">Back to all posts</a>
+    {% if page.previous %}<a href="{{ root }}{{ page.previous.url | remove_first: '/' }}">&larr; {{ page.previous.title }}</a><br>{% endif %}
+    {% if page.next %}<a href="{{ root }}{{ page.next.url | remove_first: '/' }}">{{ page.next.title }} &rarr;</a><br>{% endif %}
+    <a href="{{ root }}blog/">Back to all posts</a>
   </p>
 </div>

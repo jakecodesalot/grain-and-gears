@@ -1,9 +1,10 @@
+{% include root.html %}
 <footer class="footer text-center">
   <p>
-    <a href="{{ '/' | relative_url }}">Home</a>
-    <a href="{{ '/blog/' | relative_url }}">Blog</a>
-    <a href="{{ '/about/' | relative_url }}">About</a>
-    <a href="{{ '/contact/' | relative_url }}">Contact</a>
+    <a href="{{ root }}">Home</a>
+    <a href="{{ root }}blog/">Blog</a>
+    <a href="{{ root }}about/">About</a>
+    <a href="{{ root }}contact/">Contact</a>
   </p>
   <p>&copy; 2026 {{ site.title }}</p>
 </footer>

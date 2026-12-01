@@ -1,15 +1,16 @@
+{% include root.html %}
 <nav class="navbar navbar-expand-md navbar-dark sticky-top">
   <div class="container">
-    <a class="navbar-brand" href="{{ '/' | relative_url }}">Grain &amp; Gears</a>
+    <a class="navbar-brand" href="{{ root }}">Grain &amp; Gears</a>
     <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navMenu" aria-controls="navMenu" aria-expanded="false" aria-label="Toggle navigation">
       <span class="navbar-toggler-icon"></span>
     </button>
     <div class="collapse navbar-collapse" id="navMenu">
       <ul class="navbar-nav ms-auto">
-        <li class="nav-item"><a class="nav-link {% if page.url == '/' %}active{% endif %}" href="{{ '/' | relative_url }}">Home</a></li>
-        <li class="nav-item"><a class="nav-link {% if page.url contains '/blog' %}active{% endif %}" href="{{ '/blog/' | relative_url }}">Blog</a></li>
-        <li class="nav-item"><a class="nav-link {% if page.url contains '/about' %}active{% endif %}" href="{{ '/about/' | relative_url }}">About</a></li>
-        <li class="nav-item"><a class="nav-link {% if page.url contains '/contact' %}active{% endif %}" href="{{ '/contact/' | relative_url }}">Contact</a></li>
+        <li class="nav-item"><a class="nav-link {% if page.url == '/' %}active{% endif %}" href="{{ root }}">Home</a></li>
+        <li class="nav-item"><a class="nav-link {% if page.url contains '/blog' %}active{% endif %}" href="{{ root }}blog/">Blog</a></li>
+        <li class="nav-item"><a class="nav-link {% if page.url contains '/about' %}active{% endif %}" href="{{ root }}about/">About</a></li>
+        <li class="nav-item"><a class="nav-link {% if page.url contains '/contact' %}active{% endif %}" href="{{ root }}contact/">Contact</a></li>
       </ul>
     </div>
   </div>
