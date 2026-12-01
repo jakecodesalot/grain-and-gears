@@ -3,19 +3,42 @@ layout: default
 title: Blog
 permalink: /blog/
 ---
-<div class="page-title"><h1>Blog</h1></div>
+<div class="page-title">
+  <h1>Blog</h1>
+  <p class="mb-0">Camera repair, color grading, and film painting for people on a budget.</p>
+</div>
+
 <div class="section">
   <div class="container">
+
+    <div class="row g-3 mb-5 topic-intro">
+      <div class="col-md-4"><div class="intro-box"><h3 class="h6">Camera Repair</h3><p>Simple fixes for old cameras so you can skip the repair shop bill.</p></div></div>
+      <div class="col-md-4"><div class="intro-box"><h3 class="h6">Color Grading</h3><p>Free ways to edit your scans so they have a film look.</p></div></div>
+      <div class="col-md-4"><div class="intro-box"><h3 class="h6">Reel Painting</h3><p>Paint, scratch, and bleach actual film for one-of-a-kind frames.</p></div></div>
+    </div>
+
     <div class="filters">
       <button class="active" data-topic="all">All</button>
       <button data-topic="repair">Camera Repair</button>
       <button data-topic="grading">Color Grading</button>
       <button data-topic="painting">Reel Painting</button>
     </div>
+
+    <div class="search-row">
+      <input type="text" id="search" class="form-control" placeholder="Search posts...">
+    </div>
+    <p id="count" class="text-center"></p>
+
     <div class="row g-4">
       {% for post in site.posts %}
         {% include card.html post=post %}
       {% endfor %}
+    </div>
+    <p id="no-results" class="text-center mt-4" style="display:none;">No posts match that. Try a different word or topic.</p>
+
+    <div class="about-box mt-5">
+      <h2>Want me to cover something?</h2>
+      <p>If there's a camera problem or an editing technique you're stuck on, send it over on the <a href="{{ '/contact/' | relative_url }}">contact page</a> and I might turn it into a post.</p>
     </div>
   </div>
 </div>

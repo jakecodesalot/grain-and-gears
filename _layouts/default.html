@@ -57,6 +57,15 @@ a { color: #c8553d; }
 .footer { background-color: #222; color: #aaa; padding: 25px; font-family: Arial, sans-serif; font-size: 14px; }
 .footer a { color: #aaa; margin: 0 10px; text-decoration: none; }
 
+
+/* extra page styles */
+.intro-box { background: white; border: 1px solid #ccc; padding: 15px 18px; height: 100%; }
+.intro-box p { font-size: 14px; color: #555; margin: 0; }
+.search-row { max-width: 400px; margin: 0 auto 15px auto; }
+#count { font-family: Arial, sans-serif; font-size: 14px; color: #6f655a; }
+#contact-form { max-width: none; padding: 0; }
+#contact-form label { font-family: Arial, sans-serif; }
+.accordion-button:not(.collapsed) { background-color: #e9e1d2; color: #222; }
   </style>
 </head>
 <body>
@@ -67,25 +76,44 @@ a { color: #c8553d; }
   <script>
 // Grain & Gears javascript
 
-// blog filter buttons (only does something on the blog page)
+// blog filter buttons + search (only does something on the blog page)
 var filterBtns = document.querySelectorAll(".filters button");
 var posts = document.querySelectorAll(".post");
+var searchBox = document.getElementById("search");
+var currentTopic = "all";
+
+function updatePosts() {
+  var term = searchBox ? searchBox.value.toLowerCase() : "";
+  var shown = 0;
+  posts.forEach(function (post) {
+    var topicOk = currentTopic === "all" || post.getAttribute("data-topic") === currentTopic;
+    var searchOk = post.textContent.toLowerCase().indexOf(term) !== -1;
+    if (topicOk && searchOk) {
+      post.style.display = "block";
+      shown++;
+    } else {
+      post.style.display = "none";
+    }
+  });
+  var count = document.getElementById("count");
+  var none = document.getElementById("no-results");
+  if (count) { count.textContent = "Showing " + shown + " of " + posts.length + " posts"; }
+  if (none) { none.style.display = shown === 0 ? "block" : "none"; }
+}
 
 filterBtns.forEach(function (btn) {
   btn.addEventListener("click", function () {
-    var topic = btn.getAttribute("data-topic");
+    currentTopic = btn.getAttribute("data-topic");
     filterBtns.forEach(function (b) { b.classList.remove("active"); });
     btn.classList.add("active");
-
-    posts.forEach(function (post) {
-      if (topic === "all" || post.getAttribute("data-topic") === topic) {
-        post.style.display = "block";
-      } else {
-        post.style.display = "none";
-      }
-    });
+    updatePosts();
   });
 });
+
+if (searchBox) {
+  searchBox.addEventListener("input", updatePosts);
+  updatePosts();
+}
 
 // contact form check (only does something on the contact page)
 var form = document.getElementById("contact-form");

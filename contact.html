@@ -3,14 +3,65 @@ layout: default
 title: Contact
 permalink: /contact/
 ---
-<div class="page-title"><h1>Contact</h1></div>
-<form id="contact-form">
-  <label for="name" class="mt-3">Name</label>
-  <input type="text" id="name" class="form-control">
-  <label for="email" class="mt-3">Email</label>
-  <input type="text" id="email" class="form-control">
-  <label for="message" class="mt-3">Message</label>
-  <textarea id="message" rows="5" class="form-control"></textarea>
-  <button class="btn btn-main mt-4" type="submit">Send</button>
-  <p id="form-msg"></p>
-</form>
+<div class="page-title"><h1>Contact</h1><p class="mb-0">Questions, ideas, or a camera that won't work? Send it over.</p></div>
+
+<div class="container section">
+  <div class="row g-5">
+
+    <div class="col-md-7">
+      <form id="contact-form">
+        <label for="name">Name</label>
+        <input type="text" id="name" class="form-control">
+
+        <label for="email" class="mt-3">Email</label>
+        <input type="text" id="email" class="form-control">
+
+        <label for="topic" class="mt-3">What's it about?</label>
+        <select id="topic" class="form-select">
+          <option>Camera repair question</option>
+          <option>Color grading question</option>
+          <option>Film painting question</option>
+          <option>Post idea</option>
+          <option>Something else</option>
+        </select>
+
+        <label for="message" class="mt-3">Message</label>
+        <textarea id="message" rows="5" class="form-control"></textarea>
+
+        <button class="btn btn-main mt-4" type="submit">Send</button>
+        <p id="form-msg"></p>
+      </form>
+    </div>
+
+    <div class="col-md-5">
+      <div class="intro-box mb-3">
+        <h3 class="h6">Email</h3>
+        <p class="mb-0">yourname@example.com</p>
+      </div>
+      <div class="intro-box mb-3">
+        <h3 class="h6">Instagram</h3>
+        <p class="mb-0">@yourhandle</p>
+      </div>
+      <div class="intro-box">
+        <h3 class="h6">Response time</h3>
+        <p class="mb-0">I'm a student, so it might take me a few days to write back.</p>
+      </div>
+    </div>
+  </div>
+
+  <h2 class="mt-5">Quick Questions</h2>
+  <div class="accordion" id="faq">
+    <div class="accordion-item">
+      <h3 class="accordion-header"><button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#q1">Can you fix my camera for me?</button></h3>
+      <div id="q1" class="accordion-collapse collapse" data-bs-parent="#faq"><div class="accordion-body">Sorry, I can't take repair jobs. I can point you in the right direction though, so send me a message with the camera model and what's wrong.</div></div>
+    </div>
+    <div class="accordion-item">
+      <h3 class="accordion-header"><button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#q2">What camera should I start with?</button></h3>
+      <div id="q2" class="accordion-collapse collapse" data-bs-parent="#faq"><div class="accordion-body">A simple, fully manual 35mm SLR from a thrift store or online is a great place to start. They're cheap and easy to learn on, and most problems with them can be fixed.</div></div>
+    </div>
+    <div class="accordion-item">
+      <h3 class="accordion-header"><button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#q3">Can I share your posts in class or online?</button></h3>
+      <div id="q3" class="accordion-collapse collapse" data-bs-parent="#faq"><div class="accordion-body">Yes, go for it. Just link back to the blog.</div></div>
+    </div>
+  </div>
+</div>
