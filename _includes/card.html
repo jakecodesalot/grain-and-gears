@@ -1,0 +1,11 @@
+<div class="col-md-6 col-lg-4 post" data-topic="{{ include.post.categories | first }}">
+  <div class="card h-100">
+    <div class="pic">[ image ]</div>
+    <div class="card-body">
+      <small class="topic">{{ include.post.categories | first | capitalize }}</small>
+      <h3 class="h5 mt-1">{{ include.post.title }}</h3>
+      <p>{{ include.post.description }}</p>
+      <a href="{{ include.post.url | relative_url }}">Read more</a>
+    </div>
+  </div>
+</div>
