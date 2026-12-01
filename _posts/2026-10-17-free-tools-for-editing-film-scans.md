@@ -3,6 +3,7 @@ layout: post
 title: "Free Tools for Editing Film Scans"
 categories: [grading]
 description: "You don't need Photoshop or paid presets. Here's what I'd start with."
+image: "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQttAS8YQELLfN5n_oqm_KRVZVJf4WIX27PyYNgMCx_-KMsCS-RhUoGPf_k&s=10"
 ---
 Editing software can get expensive fast, but you can do almost everything with free programs. Here are the ones I'd start with and what each is good for.
 

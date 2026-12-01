@@ -3,6 +3,7 @@ layout: post
 title: "Grading Scans for a Warm Look"
 categories: [grading]
 description: "Curves, tones, and grain: a simple recipe for that golden film feel."
+image: "https://preview.redd.it/what-happens-when-you-let-your-kodak-gold-go-through-one-ct-v0-o6003vtyi2jd1.jpg?width=1080&crop=smart&auto=webp&s=0bd4d21613b4dc25e03eeb1692757e8b915062d4"
 ---
 A lot of the film look people love comes from a few simple choices: warm tones, soft contrast, slightly faded blacks, and a little grain. You don't need paid presets for any of it. This recipe works in free tools like GIMP, Darktable, and the browser editor Photopea.
 

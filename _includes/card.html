@@ -1,7 +1,7 @@
 {% include root.html %}
 <div class="col-md-6 col-lg-4 post" data-topic="{{ include.post.categories | first }}">
   <div class="card h-100">
-    <div class="pic">[ image ]</div>
+    {% if include.post.image %}<img class="card-img-top" src="{{ include.post.image }}" alt="{{ include.post.title }}" loading="lazy" referrerpolicy="no-referrer">{% else %}<div class="pic">[ image ]</div>{% endif %}
     <div class="card-body">
       <small class="topic">{{ include.post.categories | first | capitalize }}</small>
       <h3 class="h5 mt-1">{{ include.post.title }}</h3>

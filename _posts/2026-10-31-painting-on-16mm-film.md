@@ -3,6 +3,7 @@ layout: post
 title: "Painting on 16mm Film"
 categories: [painting]
 description: "Materials and first steps for hand-painted film frames."
+image: "https://lede-admin.nautil.us/wp-content/uploads/sites/70/6680_c5c3d4fe6b2cc463c7d7ecba17cc9de7.png"
 ---
 Painting directly on film is one of the oldest experimental film techniques. Artists have been scratching and painting on film since the early 1900s, and it's still a cheap way to make something unlike anything else. You can start with a few old strips of film and some markers.
 

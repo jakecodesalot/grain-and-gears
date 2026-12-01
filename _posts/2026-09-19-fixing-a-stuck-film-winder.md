@@ -3,6 +3,7 @@ layout: post
 title: "Fixing a Stuck Film Winder"
 categories: [repair]
 description: "Before you open the camera, check these simple things first."
+image: "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQf2PU2__0fS1iJaz0vu9kQwOVxhA5aMtaVfbx22hPDPDPi0k_ioOmQock&s=10"
 ---
 A film advance lever that won't move is one of the most common problems with old cameras, and it's usually not as bad as it feels. The lever is part of a system, and several things can lock it. Start with the easy stuff before assuming the gears are stripped.
 

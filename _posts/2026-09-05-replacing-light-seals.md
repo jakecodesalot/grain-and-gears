@@ -3,6 +3,7 @@ layout: post
 title: "Replacing Light Seals on a 35mm SLR"
 categories: [repair]
 description: "Old foam turns to goo and leaks light onto your film. Here's the cheap fix."
+image: "https://high5cameras-com.b-cdn.net/wp-content/uploads/2021/11/How-bad-can-it-be-.jpg"
 ---
 If your photos from an older camera have orange or red streaks along one edge, the light seals are probably the problem. These are thin strips of foam around the back door that keep light out. After 30 or 40 years the foam turns sticky and crumbly, and light sneaks in. A seal kit costs around $10 and replacing the foam takes about an hour.
 

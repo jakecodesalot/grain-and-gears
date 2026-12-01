@@ -3,6 +3,7 @@ layout: post
 title: "Scratching and Bleaching Film: 3 Easy Effects"
 categories: [painting]
 description: "Three quick ways to change film without paint, using things you already own."
+image: "https://cdn.assets.lomography.com/89/e867d6afedbc116a1f5b2b9fe597c6bc3705bd/886x574x2.jpg?auth=e5ce583463fd7e45d59cddd3b4e9d3c8944a514a"
 ---
 You don't need to paint to change a strip of film. These three effects use cheap tools and they look great scanned or projected. Try them on old or throwaway film first.
 
