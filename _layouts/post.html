@@ -7,7 +7,7 @@ layout: default
   <p class="mb-0">{{ page.date | date: "%B %d, %Y" }} &middot; {{ page.categories | first | capitalize }}</p>
 </div>
 <div class="container text-page">
-  <div class="pic">[ photo ]</div>
+  {% if page.image %}<img class="post-img" src="{{ page.image }}" alt="{{ page.title }}" referrerpolicy="no-referrer">{% else %}<div class="pic">[ photo ]</div>{% endif %}
   {{ content }}
   <hr>
   <p>
