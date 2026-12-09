@@ -6,7 +6,7 @@ permalink: /about/
 <div class="page-title"><h1>About</h1><p class="mb-0">The person behind the blog</p></div>
 
 <div class="container text-page" markdown="1">
-<div class="pic">[ photo of me ]</div>
+<img class="profile-pic" src="https://media.licdn.com/dms/image/v2/D5603AQEaDOiZEDrPrw/profile-displayphoto-shrink_200_200/profile-displayphoto-shrink_200_200/0/1710623313664?e=2147483647&v=beta&t=lvfgVduETAPzWnx-3p0aKO8yyJyMdVsZR0iEE8CZC-8" alt="Photo of Jake" referrerpolicy="no-referrer">
 
 ## My story
 Hey, I'm a college student who got into film photography and analog editing in high school. I got the chance to try it there and I've been hooked ever since. Film felt like something only people with money and fancy gear could do, but the more I learned, the more I realized that wasn't true.
@@ -28,10 +28,9 @@ Mostly beginners. If you have an old camera sitting in a closet, a few rolls of 
 4. **Today:** sharing what I've learned so other people can skip the frustrating parts.
 
 ## My gear
-These are placeholders, so swap them for what you actually use.
-- **Main camera:** [your camera here]
-- **Favorite film:** [your film here]
-- **Editing software:** [your software here]
+- **Main camera:** Olympus Pen FT
+- **Favorite film:** Aerochrome
+- **Editing software:** Lightroom
 - **Repair kit:** screwdrivers, tweezers, alcohol, and light seal foam
 
 If you try something from a post, let me know how it went on the [contact page](../contact/).
